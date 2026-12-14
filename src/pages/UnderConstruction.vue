@@ -41,10 +41,16 @@ onMounted(load);
         <button type="button" class="btn btn--primary btn--lg" @click="load">重試</button>
       </div>
 
-      <nav v-else class="portal__list" aria-label="講道回饋表單">
+      <nav v-else class="portal__list" aria-label="講道回饋">
         <a v-for="l in links" :key="l.label" :href="l.url" class="pbtn">
           <span class="pbtn__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="26" height="26">
+            <svg v-if="l.icon === 'calendar'" viewBox="0 0 24 24" width="26" height="26">
+              <path
+                fill="currentColor"
+                d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14v11zM7 11h5v5H7z"
+              />
+            </svg>
+            <svg v-else viewBox="0 0 24 24" width="26" height="26">
               <path
                 fill="currentColor"
                 d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm17.71-10.21a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"
@@ -53,7 +59,7 @@ onMounted(load);
           </span>
           <span class="pbtn__text">
             <span class="pbtn__label">{{ l.label }}</span>
-            <span class="pbtn__sub">填寫回饋表單</span>
+            <span class="pbtn__sub">{{ l.sub || '填寫回饋表單' }}</span>
           </span>
           <span class="pbtn__go" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="22" height="22">

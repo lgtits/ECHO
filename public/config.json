@@ -1,7 +1,7 @@
 {
   "portalLinks": [
     {
-      "label": "慧真牧師",
+      "label": "慧貞牧師",
       "url": "https://forms.gle/xjMnm4ixLj2yudUZ7"
     },
     {
@@ -10,7 +10,9 @@
     },
     {
       "label": "知予傳道",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeDxgTdAadRHqKHoe1Gbp97ym-zH3wE5I0sNgiKVV6k4VLxkg/viewform"
+      "url": "https://calendly.com/bbshen1995/60min_meeting",
+      "sub": "預約會談（60 分鐘）",
+      "icon": "calendar"
     }
   ]
 }

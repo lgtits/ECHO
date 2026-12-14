@@ -142,7 +142,8 @@
 - [x] **T155** 手機、平板接續留言面板上方只顯示原留言（內容最多 3 行），不列出底下的回覆與接續留言，上方不需要捲動；拿掉 `ComposeSheet` 的 `contextTall`／`blur`，改加 `fixedContext`（上方整段顯示、不捲動、拖曳不帶動頁面）（ux.md M5，2026-11-23）
 - [x] **T156** 管理端手機、平板、講台模式的回覆面板（`ReplySheet`）同樣只顯示原留言（3 行、`fixedContext`），不列出已有回覆；編輯舊回覆改從留言卡片牧者回覆上的「編輯」開啟（`editReplyId`），電腦右側面板 `ReplyEditor` 也會直接進入編輯（ux.md A5，2026-11-23）
 - [~] **T157** 回覆的編輯記錄：migration `20261123020000_reply_edit_history.sql`（`reply_edits` 表、`replies.edited_at`、trigger 自動記錄、RLS 跟著回覆可見性）+ pgTAP `reply_edits.test.sql`；services `replies.history`、`utils/replyHistory.ts` + Vitest；回覆上的「已編輯」→ `ReplyHistoryDialog`（會友端、管理端；spec AC6.6、D22、ux.md §5，2026-11-23）。待在 Supabase 執行 migration `👤`
-- [x] **T158** 建置中入口頁：`UnderConstruction.vue` 改為深抹茶橫幅＋三張大按鈕卡（慧真牧師／書輝牧師／知予傳道，每位講員各自一個網址），連結由 `public/config.json` 的 `portalLinks` 執行時載入（`utils/config.ts` 的 `loadPortalLinks`）（spec D23、ux.md M0）
+- [x] **T158** 建置中入口頁：`UnderConstruction.vue` 改為深抹茶橫幅＋三張大按鈕卡（慧貞牧師／書輝牧師／知予傳道，每位講員各自一個網址），連結由 `public/config.json` 的 `portalLinks` 執行時載入（`utils/config.ts` 的 `loadPortalLinks`）（spec D23、ux.md M0）
+- [x] **T159** 入口頁連結可設說明文字與圖示：`public/config.json` 的 `portalLinks` 加可選 `sub`、`icon`（`form`／`calendar`），知予傳道改為 Calendly 預約會談、行事曆圖示；連結清單無障礙標籤改為「講道回饋」（spec D23、ux.md M0，2026-12-14）
 
 **檢查點 3**：兩支手機同時進入同一場次，留言/附議即時互見；以真實資料重走檢查點 1 的完整流程。
 

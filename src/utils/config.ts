@@ -6,6 +6,10 @@ export const underConstruction: boolean = config.underConstruction;
 export interface PortalLink {
   label: string;
   url: string;
+  /** 卡片下方說明文字，預設「填寫回饋表單」 */
+  sub?: string;
+  /** 卡片圖示：form（筆，預設）／calendar（行事曆） */
+  icon?: 'form' | 'calendar';
 }
 
 /**
